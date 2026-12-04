@@ -81,7 +81,7 @@ risky-ticket-detection/
 
 ## 👥 Authors
 
-- **Ansh Khanna**
+- **Nikita Kumari**
 - **Lakshay Mittal**
 
 ---
